@@ -1,0 +1,38 @@
+[
+  {
+    "id": "APP-101",
+    "userId": "USR-001",
+    "schemeId": "SCH-KA-001",
+    "schemeName": "Yuva Nidhi Scheme",
+    "state": "Karnataka",
+    "referenceNumber": "KA-YN-2026-98124",
+    "appliedDate": "2026-10-14",
+    "status": "Under Review",
+    "notes": "Uploaded BE Degree certificate and Karnataka domicile affidavit at Seva Sindhu Bangalore One counter.",
+    "lastUpdated": "2026-10-25"
+  },
+  {
+    "id": "APP-102",
+    "userId": "USR-001",
+    "schemeId": "SCH-CEN-006",
+    "schemeName": "National Scholarship Portal (Central Sector Schemes)",
+    "state": "Central",
+    "referenceNumber": "NSP-2026-AP8712",
+    "appliedDate": "2026-09-20",
+    "status": "Approved",
+    "notes": "Verified by college Nodal Officer. First semester maintenance grant sanctioned.",
+    "lastUpdated": "2026-10-18"
+  },
+  {
+    "id": "APP-103",
+    "userId": "USR-001",
+    "schemeId": "SCH-KA-006",
+    "schemeName": "Raitha Vidya Nidhi Scheme",
+    "state": "Karnataka",
+    "referenceNumber": "SSP-RVN-2026-4431",
+    "appliedDate": "2026-11-02",
+    "status": "Applied",
+    "notes": "Application submitted via SSP Karnataka with parent FRUITS Farmer ID. Pending taluk verification.",
+    "lastUpdated": "2026-11-02"
+  }
+]

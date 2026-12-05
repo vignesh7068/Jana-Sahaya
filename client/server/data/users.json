@@ -1,0 +1,26 @@
+[
+  {
+    "id": "USR-001",
+    "name": "Kiran Kumar",
+    "email": "citizen@janasahay.gov.in",
+    "password": "Password@123",
+    "role": "citizen",
+    "state": "Karnataka",
+    "occupation": "student",
+    "phone": "+91 98765 43210",
+    "savedSchemes": ["SCH-KA-001", "SCH-KA-006", "SCH-CEN-006"],
+    "createdAt": "2026-10-01T10:00:00Z"
+  },
+  {
+    "id": "USR-002",
+    "name": "Prof. S. R. Narayan",
+    "email": "admin@janasahay.gov.in",
+    "password": "AdminPassword@123",
+    "role": "admin",
+    "state": "Karnataka",
+    "occupation": "employed",
+    "phone": "+91 91234 56789",
+    "savedSchemes": [],
+    "createdAt": "2026-09-01T08:00:00Z"
+  }
+]
